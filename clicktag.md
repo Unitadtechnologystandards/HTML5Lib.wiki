@@ -1,4 +1,4 @@
-**clicktag** _[klɪktaeg]_: URL to be opened on click.
+# **clicktag** _[klɪktaeg]_: URL to be opened on click.
 
 For HTML5 ADs clicktag has to be passed to the AD via iframe URL.
 The Ad will use location.search or something similar to read this value by its key.
@@ -10,8 +10,7 @@ The key has to be counted up starting by 2.
 Example of an iframe with clicktags:
 
 ```
-<iframe src=""></iframe>
-
+<iframe src="https://my.domain.com/index.html?clicktag=http%3A%2F%2Fwww.adserver.com%2Fclick%3F...&clicktag2=http%3A%2F%2Fwww.adserver.com%2Fclick%3F...&frameId=leaderframe"></iframe>
 ```
 
 ## FAQ
