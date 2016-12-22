@@ -10,7 +10,11 @@ The key has to be counted up starting by 2.
 Example of an iframe with clicktags:
 
 ```
-<iframe src="https://my.domain.com/index.html?clicktag=http%3A%2F%2Fwww.adserver.com%2Fclick%3F...&clicktag2=http%3A%2F%2Fwww.adserver.com%2Fclick%3F...&frameId=leaderframe"></iframe>
+<iframe src="https://my.domain.com/index.html?
+    clicktag=http%3A%2F%2Fwww.adserver.com%2Fclick%3F...&
+    clicktag2=http%3A%2F%2Fwww.adserver.com%2Fclick%3F...&
+    frameId=leaderframe">
+</iframe>
 ```
 
 ## FAQ
