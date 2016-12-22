@@ -17,5 +17,7 @@ Example of an iframe with clicktags:
 </iframe>
 ```
 
+The AD has to use a script like [this](https://github.com/Unitadtechnologystandards/HTML5Lib/blob/master/src/creative/Clicktag.js) to get those values and set it as href or window.open var
+
 ## FAQ
 
